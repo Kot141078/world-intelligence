@@ -181,8 +181,8 @@
     },
     {
       "path": "metadata/RELEASE_STATUS.json",
-      "size_bytes": 172,
-      "sha256": "04278b702753251fde30b9220476ccb3c06ebb4e18363f41adf7abc0f1f8ef48",
+      "size_bytes": 491,
+      "sha256": "a1acf6dd435af369e8330a7ede87ad569848bf97cabf43f73fd3b5ac862d4a44",
       "media_type": "application/json"
     },
     {
@@ -205,14 +205,14 @@
     },
     {
       "path": "RELEASE_STATUS.md",
-      "size_bytes": 285,
-      "sha256": "c3fe62a5f1c457b52aa392d8bc30e870afa4c4a5fd686ced13f2643b7f372753",
+      "size_bytes": 378,
+      "sha256": "712f865549f2736d033e0ab78d6247eb51be09bd505038125accde9a2b80b9a0",
       "media_type": "text/markdown"
     },
     {
       "path": "REPO_INDEX.json",
-      "size_bytes": 13990,
-      "sha256": "168855b3d1a131790324b30841423387c7030a06e02368b7dc8ce9a520b49e34",
+      "size_bytes": 14129,
+      "sha256": "34cee1b86ad9964f18501e3e58511c4ce4862240b39d3ecd0fb6d6dc9983c331",
       "media_type": "application/json"
     },
     {

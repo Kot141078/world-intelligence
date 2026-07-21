@@ -4,7 +4,6 @@
   "website": "https://ivankotov.eu/world-intelligence/",
   "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0",
   "downloads": "https://github.com/Kot141078/world-intelligence/blob/v1.0.0/DOWNLOADS.md",
-  "release_commit": null,
   "languages": [
     "en-GB",
     "ru",
@@ -220,5 +219,9 @@
         "cover": "7c32ab3ab379f26e46abb4a5adfd1d5994a174ee3e907bec063717727ba2e0e8"
       }
     }
-  ]
+  ],
+  "version": "1.0.0",
+  "publication_status": "PUBLIC_RELEASE",
+  "canonical_tag": "v1.0.0",
+  "initial_content_commit": "5f3f898e4de942049c801520d3d2cb3063c3ff48"
 }
