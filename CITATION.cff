@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite this complete multilingual edition, please use the following metadata."
+type: book
+title: "World Intelligence: Humans, c, and Temporal AI Presence Beyond the Age of Agents"
+version: "1.0.0"
+date-released: "2026-07-21"
+authors:
+  - family-names: "Kotov"
+    given-names: "Ivan"
+    orcid: "https://orcid.org/0009-0009-6002-9845"
+url: "https://ivankotov.eu/world-intelligence/"
+repository-code: "https://github.com/Kot141078/world-intelligence"
+abstract: "Complete multilingual edition in English, Russian, French, German, Spanish, Dutch, and Simplified Chinese."
+keywords:
+  - artificial intelligence
+  - temporal AI
+  - AI continuity
+  - AI agents
+  - AI memory
+  - governed binding
+  - c equals a plus b
+  - multilingual book

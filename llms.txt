@@ -1,0 +1,10 @@
+# World Intelligence
+
+Complete multilingual book by Ivan Kotov. Seven languages; Markdown, PDF,
+DOCX and FB2; Prologue, Chapters 1-22, Epilogue.
+
+- Repository: https://github.com/Kot141078/world-intelligence
+- Release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0
+- Downloads: https://github.com/Kot141078/world-intelligence/blob/v1.0.0/DOWNLOADS.md
+- Website: https://ivankotov.eu/world-intelligence/
+- Rights: All rights reserved; see LICENSE and RIGHTS.json

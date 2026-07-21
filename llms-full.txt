@@ -1,0 +1,68 @@
+# World Intelligence - expanded machine index
+
+Author: Ivan Kotov
+Version: 1.0.0
+Structure: Prologue, Chapters 1-22, Epilogue
+Rights: All rights reserved
+
+Repository: https://github.com/Kot141078/world-intelligence
+Release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0
+Website: https://ivankotov.eu/world-intelligence/
+
+## Editions
+
+### English (en-GB)
+Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/en/md/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.md
+PDF: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.pdf
+DOCX: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.docx
+FB2: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.fb2
+ZIP: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.zip
+
+### Russian (ru)
+Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/ru/md/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.md
+PDF: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.pdf
+DOCX: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.docx
+FB2: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.fb2
+ZIP: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.zip
+
+### French (fr-FR)
+Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/fr/md/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.md
+PDF: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.pdf
+DOCX: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.docx
+FB2: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.fb2
+ZIP: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.zip
+
+### German (de)
+Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/de/md/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.md
+PDF: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.pdf
+DOCX: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.docx
+FB2: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.fb2
+ZIP: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.zip
+
+### Spanish (es)
+Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/es/md/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.md
+PDF: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.pdf
+DOCX: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.docx
+FB2: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.fb2
+ZIP: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.zip
+
+### Dutch (nl-NL)
+Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/nl/md/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.md
+PDF: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.pdf
+DOCX: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.docx
+FB2: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.fb2
+ZIP: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.zip
+
+### Simplified Chinese (zh-CN)
+Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/zh-CN/md/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.md
+PDF: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.pdf
+DOCX: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.docx
+FB2: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.fb2
+ZIP: https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.zip
+
+## Rights
+
+No open-source, open-content, audiobook, TTS publication, synthetic-voice, voice-cloning, media-adaptation, or commercial model-training licence is granted.
+
+Integrity: MANIFEST.json and hashes/
+Citation: CITATION.cff

@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.log
+__pycache__/
+.pytest_cache/
+_verify/
+_temp/

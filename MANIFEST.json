@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "version": "1.0.0",
+  "status": "VALIDATED_PUBLIC_RELEASE",
+  "publication_date": "2026-07-21",
+  "manifest_self_hash_included": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 119,
+      "sha256": "c5c9fd4ee67d1ea9ec9dd1a67f04599d53da08db5719baa7553b7196ec9b3824",
+      "media_type": "application/octet-stream"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 92,
+      "sha256": "a12b84a24349daa6a32a9294bb8e8cde2e827ea42beebd69b83eb89f07e7be36",
+      "media_type": "application/octet-stream"
+    },
+    {
+      "path": "AUDIOBOOK_RIGHTS.md",
+      "size_bytes": 487,
+      "sha256": "aab218b1e97c65d8720df50d6db5236ccc9c66f69f8aca3a596217481685877c",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "BOOK_METADATA.json",
+      "size_bytes": 1106,
+      "sha256": "ad34382b2adff7efcd66c9858bed040d85cb5d2a3e83e9b95c1b17faf8ac0456",
+      "media_type": "application/json"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 768,
+      "sha256": "e1420c9cdee755c51f362bd4601f3198241899854db655975758e532729c8eb3",
+      "media_type": "application/yaml"
+    },
+    {
+      "path": "COPYRIGHT.md",
+      "size_bytes": 758,
+      "sha256": "d463e8f6f497d009c8d439b32f2499e17cf4572bff60c71db20da20391c5cf27",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "covers/de/WORLD_INTELLIGENCE_COVER_DE_v1_0_0.png",
+      "size_bytes": 3123061,
+      "sha256": "b80027847bddcaccbc05ff91a377192147a329045533240fc78b69e3a4620548",
+      "media_type": "image/png"
+    },
+    {
+      "path": "covers/en/WORLD_INTELLIGENCE_COVER_EN_v1_0_0.png",
+      "size_bytes": 3091247,
+      "sha256": "1edb631f361392f6c3db6bc2689b3139aa7df31db4b3eab3c9e6f809d53b830c",
+      "media_type": "image/png"
+    },
+    {
+      "path": "covers/es/WORLD_INTELLIGENCE_COVER_ES_v1_0_0.png",
+      "size_bytes": 2749813,
+      "sha256": "b61ad192fec20c554193f00fe096a6cc42efd6f708b60262d80255d2325b9ead",
+      "media_type": "image/png"
+    },
+    {
+      "path": "covers/fr/WORLD_INTELLIGENCE_COVER_FR_v1_0_0.png",
+      "size_bytes": 3057649,
+      "sha256": "f149158b3f3fea9dc28f34643fdb3deebf7210009bda84ad904fa5f7000750cf",
+      "media_type": "image/png"
+    },
+    {
+      "path": "covers/nl/WORLD_INTELLIGENCE_COVER_NL_v1_0_0.png",
+      "size_bytes": 2986748,
+      "sha256": "5490534ad8c8116c517b5edf57aa787f1b1bff188c7916c8abf6e4d201c392a3",
+      "media_type": "image/png"
+    },
+    {
+      "path": "covers/ru/WORLD_INTELLIGENCE_COVER_RU_v1_0_0.png",
+      "size_bytes": 3176780,
+      "sha256": "7c065c796dbe73a113b2497f1aef836034e16c83177d1e4e818e363cba0dae62",
+      "media_type": "image/png"
+    },
+    {
+      "path": "covers/zh-CN/WORLD_INTELLIGENCE_COVER_ZH-CN_v1_0_0.png",
+      "size_bytes": 2954422,
+      "sha256": "7c32ab3ab379f26e46abb4a5adfd1d5994a174ee3e907bec063717727ba2e0e8",
+      "media_type": "image/png"
+    },
+    {
+      "path": "DOWNLOADS.md",
+      "size_bytes": 5964,
+      "sha256": "0d43ebfb376ffcb8c0b18326b383000bac758bc884a8399c2eedd93d2cc14785",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "editions/de/md/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.md",
+      "size_bytes": 412254,
+      "sha256": "5cdd165ee31b5e48d5fdb3c700fae8b0c1714ea041b635cf5af8de2ffffe85b1",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "editions/en/md/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.md",
+      "size_bytes": 347544,
+      "sha256": "986a54391c45376e7f0746f915c75edcee8891d9efec288cde58c74aeeda29d3",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "editions/es/md/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.md",
+      "size_bytes": 395979,
+      "sha256": "d485161b2d7df9fd79a8526bcb5f44a9456e0c517ab1f51d41859590351fcfad",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "editions/fr/md/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.md",
+      "size_bytes": 430467,
+      "sha256": "7fa93872b25ec8b7c4437d5623110b89c7ddeef4eb83d30f4f3acdbe1f09ebf4",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "editions/nl/md/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.md",
+      "size_bytes": 390635,
+      "sha256": "1be803b961d37617e366a68ed26902d418e84434bcdc678ff6e830a5621857c4",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "editions/ru/md/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.md",
+      "size_bytes": 599570,
+      "sha256": "cf25f651cc1554ceb1b2b24a7f95a57ad5d2756c3ad7e7674d1dd91ccdcced28",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "editions/zh-CN/md/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.md",
+      "size_bytes": 332126,
+      "sha256": "2ed8130dd0b591a3347951b52afe960d4b37f669213ee1a92c8c3a099d6a5166",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "EDITIONS_MATRIX.json",
+      "size_bytes": 10977,
+      "sha256": "82d49b80974509ae6a38107cb3a91c31401f78e251d0cad1185248d1551a8c5a",
+      "media_type": "application/json"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 3504,
+      "sha256": "2bebb7e0500f9fc433e82c4cf9f2b8e2998b7c032c49d20130675e77260ab1d9",
+      "media_type": "application/octet-stream"
+    },
+    {
+      "path": "llms-full.txt",
+      "size_bytes": 5074,
+      "sha256": "269e5213ea4c54485e32d691c8a9e1687bca5834f9e7565668c36cd6dc4deee4",
+      "media_type": "text/plain"
+    },
+    {
+      "path": "llms.txt",
+      "size_bytes": 484,
+      "sha256": "dcd3e43b9f7aea901c931efa362051505c6531ade760747180a9b2611bcf0c8d",
+      "media_type": "text/plain"
+    },
+    {
+      "path": "MACHINE_ENTRY.md",
+      "size_bytes": 722,
+      "sha256": "c700618b90815492b6bfa81fcbafad31f6f109bf4b322c250e69ee58b763e54f",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "MEDIA_ADAPTATION_RIGHTS.md",
+      "size_bytes": 401,
+      "sha256": "5fa164c6b45403be8e8b9c0ad8bb97800118159c8ccc00282e7b69172eea41e2",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "metadata/ASSET_MAP.json",
+      "size_bytes": 12701,
+      "sha256": "07f02c40fcd20139e7678f656be958be8aa9c71b56b74fc0936710a418a3e8c6",
+      "media_type": "application/json"
+    },
+    {
+      "path": "metadata/COVER_PROVENANCE.json",
+      "size_bytes": 2029,
+      "sha256": "57ac09b7d938df259b50db1b3934165fa25047697d1a5fbb641eadf6cfc65573",
+      "media_type": "application/json"
+    },
+    {
+      "path": "metadata/RELEASE_STATUS.json",
+      "size_bytes": 172,
+      "sha256": "04278b702753251fde30b9220476ccb3c06ebb4e18363f41adf7abc0f1f8ef48",
+      "media_type": "application/json"
+    },
+    {
+      "path": "metadata/SOURCE_PROVENANCE.json",
+      "size_bytes": 1962,
+      "sha256": "96f190c6b97ca88dbf69150bdde938577bd54cbc6985154d239937ff40e10733",
+      "media_type": "application/json"
+    },
+    {
+      "path": "NOTICE.txt",
+      "size_bytes": 153,
+      "sha256": "76735f6aec6b0481329ccaef7cee6600905c945ffd6728484d843ca4083e5259",
+      "media_type": "text/plain"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 1548,
+      "sha256": "feff2de553ce2ae43f34553a22581312b9138d6b18adb8d7ae0dd1c6bd541802",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "RELEASE_STATUS.md",
+      "size_bytes": 285,
+      "sha256": "c3fe62a5f1c457b52aa392d8bc30e870afa4c4a5fd686ced13f2643b7f372753",
+      "media_type": "text/markdown"
+    },
+    {
+      "path": "REPO_INDEX.json",
+      "size_bytes": 13990,
+      "sha256": "168855b3d1a131790324b30841423387c7030a06e02368b7dc8ce9a520b49e34",
+      "media_type": "application/json"
+    },
+    {
+      "path": "RIGHTS.json",
+      "size_bytes": 480,
+      "sha256": "a4328877f27eef054bd613de19e58a287c812bf6d7ae934593e747498b84e2b2",
+      "media_type": "application/json"
+    }
+  ]
+}

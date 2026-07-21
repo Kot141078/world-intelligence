@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "filename": "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0.md",
+      "sha256": "7cdd8adcff670af088859f0970029e8b36947999d06f62ac0350211c509db140",
+      "language": "EN",
+      "role": "canonical literary source",
+      "classification": "canonical source"
+    },
+    {
+      "filename": "WORLD_INTELLIGENCE_RU_COMPLETE_v1_0.md",
+      "sha256": "f51294f89f6fa6449af5324a449fa87cf475e5445bc456f9507e645d426c0230",
+      "language": "RU",
+      "role": "canonical literary source",
+      "classification": "canonical source"
+    },
+    {
+      "filename": "INTELLIGENCE_MONDIALE_EDITION_FRANCAISE_INTEGRALE_v1_0.md",
+      "sha256": "c1e3e9bce3b26fce415ee6312569cca0cfabbede7b9f01700d7bf09d2d161d3b",
+      "language": "FR",
+      "role": "canonical literary source",
+      "classification": "canonical source"
+    },
+    {
+      "filename": "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0.md",
+      "sha256": "0d64d663fef0eb7649c6b9c0882a91a47ce879c8971c6f0add7c1a2ff259bacd",
+      "language": "DE",
+      "role": "canonical literary source",
+      "classification": "canonical source"
+    },
+    {
+      "filename": "INTELIGENCIA_MUNDIAL_EDICION_COMPLETA_ES.md",
+      "sha256": "6fc0d20bc1c01def3d4206c7f9ac4a61d72e2f8ed289828c482ba39b5297f19a",
+      "language": "ES",
+      "role": "canonical literary source",
+      "classification": "canonical source"
+    },
+    {
+      "filename": "WERELDINTELLIGENTIE_VOLLEDIGE_EDITIE_NL_v1_0.md",
+      "sha256": "0614cb90200fa61648cb0dee33b69b59b28be068adab0157e89ad8ae5675cf2f",
+      "language": "NL",
+      "role": "canonical literary source",
+      "classification": "canonical source"
+    },
+    {
+      "filename": "WORLD_INTELLIGENCE_ZH_CN_COMPLETE_BOOK_v1_0.md",
+      "sha256": "a52623387fdfee81d55d4b167e598e3a4b1da64afc093613a258b4ce5b096648",
+      "language": "ZH-CN",
+      "role": "canonical literary source",
+      "classification": "canonical source"
+    }
+  ]
+}
