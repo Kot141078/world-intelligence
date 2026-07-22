@@ -1,5 +1,7 @@
 # World Intelligence
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21497098.svg)](https://doi.org/10.5281/zenodo.21497098)
+
 ## Humans, `c`, and Temporal AI Presence Beyond the Age of Agents
 
 Complete multilingual edition by **Ivan Kotov**.
@@ -32,6 +34,20 @@ Prologue + Chapters 1–22 + Epilogue
 - FB2
 
 See the stable [download matrix](DOWNLOADS.md) for tag-pinned reading and package links.
+
+## DOI and archival record
+
+The complete multilingual edition v1.0.0 is archived on Zenodo.
+
+- **Version DOI:** [10.5281/zenodo.21497098](https://doi.org/10.5281/zenodo.21497098)
+- **All-versions DOI:** [10.5281/zenodo.21497097](https://doi.org/10.5281/zenodo.21497097)
+- **Zenodo record:** [21497098](https://zenodo.org/records/21497098)
+
+Use the **version DOI** when citing this specific frozen edition.
+
+Suggested citation:
+
+> Kotov, Ivan. *World Intelligence: Humans, c, and Temporal AI Presence Beyond the Age of Agents — Complete Multilingual Edition v1.0.0.* Ivan Kotov, 2026. https://doi.org/10.5281/zenodo.21497098
 
 ## Rights
 

@@ -4,6 +4,14 @@ Stable downloads for **World Intelligence - Complete Multilingual Edition v1.0.0
 
 Tagged release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0
 
+## Archival record and citation
+
+- [Zenodo record for v1.0.0](https://doi.org/10.5281/zenodo.21497098)
+- [All Zenodo versions](https://doi.org/10.5281/zenodo.21497097)
+
+The Zenodo record archives the same 31 public release assets published with
+GitHub Release `v1.0.0`.
+
 <a id="en"></a>
 ## English
 

@@ -21,6 +21,11 @@
   "website": "https://ivankotov.eu/world-intelligence/",
   "repository": "https://github.com/Kot141078/world-intelligence",
   "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0",
+  "identifiers": {
+    "doi": "10.5281/zenodo.21497098",
+    "concept_doi": "10.5281/zenodo.21497097",
+    "zenodo_record": "https://zenodo.org/records/21497098"
+  },
   "rights": {
     "copyright": "Copyright © 2026 Ivan Kotov",
     "status": "All rights reserved",

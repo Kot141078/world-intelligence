@@ -8,5 +8,12 @@
   "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0",
   "website": "https://ivankotov.eu/world-intelligence/",
   "initial_content_commit": "5f3f898e4de942049c801520d3d2cb3063c3ff48",
-  "canonical_commit_resolution": "refs/heads/main == refs/tags/v1.0.0"
+  "canonical_commit_resolution": "refs/tags/v1.0.0 is the frozen release snapshot; refs/heads/main may contain later metadata-only commits",
+  "zenodo": {
+    "status": "published",
+    "version_doi": "10.5281/zenodo.21497098",
+    "concept_doi": "10.5281/zenodo.21497097",
+    "record_url": "https://zenodo.org/records/21497098",
+    "file_count": 31
+  }
 }

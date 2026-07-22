@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: "If you cite this complete multilingual edition, please use the following metadata."
-type: book
 title: "World Intelligence: Humans, c, and Temporal AI Presence Beyond the Age of Agents"
 version: "1.0.0"
 date-released: "2026-07-21"
+doi: "10.5281/zenodo.21497098"
 authors:
   - family-names: "Kotov"
     given-names: "Ivan"
     orcid: "https://orcid.org/0009-0009-6002-9845"
-url: "https://ivankotov.eu/world-intelligence/"
+    affiliation: "Independent Researcher, Brussels, Belgium"
+url: "https://doi.org/10.5281/zenodo.21497098"
 repository-code: "https://github.com/Kot141078/world-intelligence"
 abstract: "Complete multilingual edition in English, Russian, French, German, Spanish, Dutch, and Simplified Chinese."
 keywords:
@@ -20,3 +21,16 @@ keywords:
   - governed binding
   - c equals a plus b
   - multilingual book
+preferred-citation:
+  type: book
+  title: "World Intelligence: Humans, c, and Temporal AI Presence Beyond the Age of Agents — Complete Multilingual Edition v1.0.0"
+  authors:
+    - family-names: "Kotov"
+      given-names: "Ivan"
+      orcid: "https://orcid.org/0009-0009-6002-9845"
+  year: 2026
+  publisher:
+    name: "Ivan Kotov"
+  version: "1.0.0"
+  doi: "10.5281/zenodo.21497098"
+  url: "https://doi.org/10.5281/zenodo.21497098"

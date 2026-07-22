@@ -25,14 +25,14 @@
     },
     {
       "path": "BOOK_METADATA.json",
-      "size_bytes": 1106,
-      "sha256": "ad34382b2adff7efcd66c9858bed040d85cb5d2a3e83e9b95c1b17faf8ac0456",
+      "size_bytes": 1273,
+      "sha256": "3320c16a2499d23e10468b79208b5bcbfe681bca242350e1eed21720173d8754",
       "media_type": "application/json"
     },
     {
       "path": "CITATION.cff",
-      "size_bytes": 768,
-      "sha256": "e1420c9cdee755c51f362bd4601f3198241899854db655975758e532729c8eb3",
+      "size_bytes": 1282,
+      "sha256": "633ffd7a1e1ad556ac4b6b832f87f22d5774c739a19cf7baeab1d303363e5f28",
       "media_type": "application/yaml"
     },
     {
@@ -85,8 +85,8 @@
     },
     {
       "path": "DOWNLOADS.md",
-      "size_bytes": 5964,
-      "sha256": "0d43ebfb376ffcb8c0b18326b383000bac758bc884a8399c2eedd93d2cc14785",
+      "size_bytes": 6235,
+      "sha256": "b213df28022a696028df46a71177d4f4942bbfa6824b0bdd3dc5be2a52a72bc0",
       "media_type": "text/markdown"
     },
     {
@@ -145,20 +145,20 @@
     },
     {
       "path": "llms-full.txt",
-      "size_bytes": 5074,
-      "sha256": "269e5213ea4c54485e32d691c8a9e1687bca5834f9e7565668c36cd6dc4deee4",
+      "size_bytes": 5276,
+      "sha256": "423bcff50624081ded09c90628cc83e666f429250388b85f6252d45cb8188cbd",
       "media_type": "text/plain"
     },
     {
       "path": "llms.txt",
-      "size_bytes": 484,
-      "sha256": "dcd3e43b9f7aea901c931efa362051505c6531ade760747180a9b2611bcf0c8d",
+      "size_bytes": 692,
+      "sha256": "71014c735d8bdf5d7bd256d88ef194bbaa5a69c5fbe77d9dc207b321753acb31",
       "media_type": "text/plain"
     },
     {
       "path": "MACHINE_ENTRY.md",
-      "size_bytes": 722,
-      "sha256": "c700618b90815492b6bfa81fcbafad31f6f109bf4b322c250e69ee58b763e54f",
+      "size_bytes": 914,
+      "sha256": "9187962ff70633aea4ab1b71d937bd5605ab411683b6218cacf377a776bc2295",
       "media_type": "text/markdown"
     },
     {
@@ -180,9 +180,15 @@
       "media_type": "application/json"
     },
     {
+      "path": "metadata/DOI.json",
+      "size_bytes": 909,
+      "sha256": "d3bb0fc17db9eaabb3eac6ef3b90bd73f8e7cdc4aecc306eca1b0fde6db2b217",
+      "media_type": "application/json"
+    },
+    {
       "path": "metadata/RELEASE_STATUS.json",
-      "size_bytes": 491,
-      "sha256": "a1acf6dd435af369e8330a7ede87ad569848bf97cabf43f73fd3b5ac862d4a44",
+      "size_bytes": 776,
+      "sha256": "a4e050fe0852ef742e353d972bdf5ef157dd8239e05616af5e2411f0dc44c771",
       "media_type": "application/json"
     },
     {
@@ -199,20 +205,20 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 1548,
-      "sha256": "feff2de553ce2ae43f34553a22581312b9138d6b18adb8d7ae0dd1c6bd541802",
+      "size_bytes": 2284,
+      "sha256": "5557cfeeeae3c8ca7a52fa69364ace0ff247de064acd11d34a49d418efdedc77",
       "media_type": "text/markdown"
     },
     {
       "path": "RELEASE_STATUS.md",
-      "size_bytes": 378,
-      "sha256": "712f865549f2736d033e0ab78d6247eb51be09bd505038125accde9a2b80b9a0",
+      "size_bytes": 681,
+      "sha256": "644fa37fbc63f9a75e54b6c7a0fcf33d4782ca3f2ef70e9a18e9bfd96b6a4831",
       "media_type": "text/markdown"
     },
     {
       "path": "REPO_INDEX.json",
-      "size_bytes": 14129,
-      "sha256": "34cee1b86ad9964f18501e3e58511c4ce4862240b39d3ecd0fb6d6dc9983c331",
+      "size_bytes": 14536,
+      "sha256": "2e47c1e0d706b829033900810a32e16475058e1a0fd1537caf46813b7b96c06f",
       "media_type": "application/json"
     },
     {

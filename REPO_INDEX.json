@@ -4,6 +4,20 @@
   "website": "https://ivankotov.eu/world-intelligence/",
   "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0",
   "downloads": "https://github.com/Kot141078/world-intelligence/blob/v1.0.0/DOWNLOADS.md",
+  "public_nodes": [
+    {
+      "type": "archival_record",
+      "name": "Zenodo v1.0.0 record",
+      "url": "https://doi.org/10.5281/zenodo.21497098",
+      "identifier": "10.5281/zenodo.21497098"
+    },
+    {
+      "type": "concept_doi",
+      "name": "World Intelligence all-versions DOI",
+      "url": "https://doi.org/10.5281/zenodo.21497097",
+      "identifier": "10.5281/zenodo.21497097"
+    }
+  ],
   "languages": [
     "en-GB",
     "ru",

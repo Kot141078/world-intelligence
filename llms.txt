@@ -7,4 +7,7 @@ DOCX and FB2; Prologue, Chapters 1-22, Epilogue.
 - Release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0
 - Downloads: https://github.com/Kot141078/world-intelligence/blob/v1.0.0/DOWNLOADS.md
 - Website: https://ivankotov.eu/world-intelligence/
+- Version DOI (primary citation for v1.0.0): https://doi.org/10.5281/zenodo.21497098
+- Concept DOI (all versions): https://doi.org/10.5281/zenodo.21497097
+- Zenodo record: https://zenodo.org/records/21497098
 - Rights: All rights reserved; see LICENSE and RIGHTS.json
