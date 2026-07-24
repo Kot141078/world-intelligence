@@ -1,6 +1,7 @@
 {
   "schema_version": "1.0",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "release": "v1.1.0",
   "assets": [
     {
       "language": "EN",
@@ -13,12 +14,12 @@
         "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.zip"
       ],
       "urls": {
-        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/en/md/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.md",
-        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.pdf",
-        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.docx",
-        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.fb2",
-        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.zip",
-        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/covers/en/WORLD_INTELLIGENCE_COVER_EN_v1_0_0.png"
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/en/md/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/en/WORLD_INTELLIGENCE_COVER_EN_v1_0_0.png"
       },
       "sha256": {
         "md": "986a54391c45376e7f0746f915c75edcee8891d9efec288cde58c74aeeda29d3",
@@ -27,7 +28,8 @@
         "fb2": "e62c0019db7be0de606b2390a2d7912a14ca51cb65a92f5da1cef00e128bac49",
         "zip": "0073771e64f139f05701107082b8e5d2450d83ef55abba30f709d9984837c93c",
         "cover": "1edb631f361392f6c3db6bc2689b3139aa7df31db4b3eab3c9e6f809d53b830c"
-      }
+      },
+      "content_version": "1.0.0"
     },
     {
       "language": "RU",
@@ -40,12 +42,12 @@
         "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.zip"
       ],
       "urls": {
-        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/ru/md/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.md",
-        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.pdf",
-        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.docx",
-        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.fb2",
-        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.zip",
-        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/covers/ru/WORLD_INTELLIGENCE_COVER_RU_v1_0_0.png"
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/ru/md/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/ru/WORLD_INTELLIGENCE_COVER_RU_v1_0_0.png"
       },
       "sha256": {
         "md": "cf25f651cc1554ceb1b2b24a7f95a57ad5d2756c3ad7e7674d1dd91ccdcced28",
@@ -54,7 +56,8 @@
         "fb2": "53db6d4a5c3a709588b14f51ef0604df773f44cad856712d4146379fd6224c4f",
         "zip": "08e65ef605830fc8015a216598280b5668acecd0c535ddb4d85b7cb121c7e080",
         "cover": "7c065c796dbe73a113b2497f1aef836034e16c83177d1e4e818e363cba0dae62"
-      }
+      },
+      "content_version": "1.0.0"
     },
     {
       "language": "FR",
@@ -67,12 +70,12 @@
         "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.zip"
       ],
       "urls": {
-        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/fr/md/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.md",
-        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.pdf",
-        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.docx",
-        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.fb2",
-        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.zip",
-        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/covers/fr/WORLD_INTELLIGENCE_COVER_FR_v1_0_0.png"
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/fr/md/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/fr/WORLD_INTELLIGENCE_COVER_FR_v1_0_0.png"
       },
       "sha256": {
         "md": "7fa93872b25ec8b7c4437d5623110b89c7ddeef4eb83d30f4f3acdbe1f09ebf4",
@@ -81,7 +84,8 @@
         "fb2": "e781223f5e2d7bc3c99c1c1dc645377578d25dc1a2a3b0ca15130431d578b1d0",
         "zip": "38ddc3e6267dd2c236b18492b0d227d749638e5078b80cc73d4e0768a6654725",
         "cover": "f149158b3f3fea9dc28f34643fdb3deebf7210009bda84ad904fa5f7000750cf"
-      }
+      },
+      "content_version": "1.0.0"
     },
     {
       "language": "DE",
@@ -94,12 +98,12 @@
         "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.zip"
       ],
       "urls": {
-        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/de/md/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.md",
-        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.pdf",
-        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.docx",
-        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.fb2",
-        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.zip",
-        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/covers/de/WORLD_INTELLIGENCE_COVER_DE_v1_0_0.png"
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/de/md/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/de/WORLD_INTELLIGENCE_COVER_DE_v1_0_0.png"
       },
       "sha256": {
         "md": "5cdd165ee31b5e48d5fdb3c700fae8b0c1714ea041b635cf5af8de2ffffe85b1",
@@ -108,7 +112,8 @@
         "fb2": "2c19963e893df6d74085c88f1ec23d4866ddb868eed77234fe7b72f46fec6bd3",
         "zip": "2a9c032bca60b96e8004a39f4486526ac96273cff69111c0336c6d337b533f53",
         "cover": "b80027847bddcaccbc05ff91a377192147a329045533240fc78b69e3a4620548"
-      }
+      },
+      "content_version": "1.0.0"
     },
     {
       "language": "ES",
@@ -121,12 +126,12 @@
         "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.zip"
       ],
       "urls": {
-        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/es/md/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.md",
-        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.pdf",
-        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.docx",
-        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.fb2",
-        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.zip",
-        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/covers/es/WORLD_INTELLIGENCE_COVER_ES_v1_0_0.png"
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/es/md/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/es/WORLD_INTELLIGENCE_COVER_ES_v1_0_0.png"
       },
       "sha256": {
         "md": "d485161b2d7df9fd79a8526bcb5f44a9456e0c517ab1f51d41859590351fcfad",
@@ -135,7 +140,8 @@
         "fb2": "0619fd2e6903d783088fe1d82991e84acba8a321871fa9338b275be2e256cae7",
         "zip": "da235585ebc59d1641917315e1950af079bd500aac4247ca339822b3a638b3c8",
         "cover": "b61ad192fec20c554193f00fe096a6cc42efd6f708b60262d80255d2325b9ead"
-      }
+      },
+      "content_version": "1.0.0"
     },
     {
       "language": "NL",
@@ -148,12 +154,12 @@
         "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.zip"
       ],
       "urls": {
-        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/nl/md/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.md",
-        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.pdf",
-        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.docx",
-        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.fb2",
-        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.zip",
-        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/covers/nl/WORLD_INTELLIGENCE_COVER_NL_v1_0_0.png"
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/nl/md/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/nl/WORLD_INTELLIGENCE_COVER_NL_v1_0_0.png"
       },
       "sha256": {
         "md": "1be803b961d37617e366a68ed26902d418e84434bcdc678ff6e830a5621857c4",
@@ -162,7 +168,36 @@
         "fb2": "6066b164b1e192c750b15b92fe170137a8cdcdca11952904a3505829fb077a06",
         "zip": "42f27e8831d762e6613ab0faf87221a391c5c78330d6099751022f505d3aba7b",
         "cover": "5490534ad8c8116c517b5edf57aa787f1b1bff188c7916c8abf6e4d201c392a3"
-      }
+      },
+      "content_version": "1.0.0"
+    },
+    {
+      "language": "IT",
+      "markdown": "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.md",
+      "cover": "WORLD_INTELLIGENCE_COVER_IT_v1_1_0.png",
+      "release_assets": [
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.zip"
+      ],
+      "urls": {
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/it/md/WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/it/WORLD_INTELLIGENCE_COVER_IT_v1_1_0.png"
+      },
+      "sha256": {
+        "md": "0e7c943286b6764437103089c1be08a73145d45693fc20a8b7551a8696c7b6c5",
+        "pdf": "2446ce59a2dbdcef514120ffdece8d24ba3a93bf732d60f81a4ff8ce4085cba5",
+        "docx": "ed7ad77f0be1627b45b31d6bb0e7cbf241d81ecb293c66d15931645fe7dea5a2",
+        "fb2": "5728b2801f589dab8b47fa2db20534cf89354d88377bca9b7fe45b232ee6337b",
+        "zip": "501a85987715bf58a2d4cc2826d786278d8bac0cf3b5d52ee82a6810d0611491",
+        "cover": "375a21824d4f8e742a65ff95c404e7c4c17c85cac8a35be8274550e06c09809e"
+      },
+      "content_version": "1.1.0"
     },
     {
       "language": "ZH-CN",
@@ -175,12 +210,12 @@
         "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.zip"
       ],
       "urls": {
-        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/editions/zh-CN/md/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.md",
-        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.pdf",
-        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.docx",
-        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.fb2",
-        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.0.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.zip",
-        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.0.0/covers/zh-CN/WORLD_INTELLIGENCE_COVER_ZH-CN_v1_0_0.png"
+        "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/editions/zh-CN/md/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.md",
+        "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.pdf",
+        "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.docx",
+        "fb2_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.fb2",
+        "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.1.0/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.zip",
+        "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.1.0/covers/zh-CN/WORLD_INTELLIGENCE_COVER_ZH-CN_v1_0_0.png"
       },
       "sha256": {
         "md": "2ed8130dd0b591a3347951b52afe960d4b37f669213ee1a92c8c3a099d6a5166",
@@ -189,7 +224,8 @@
         "fb2": "8a657610c365a038b24a675e2cfec6862f786bbe6b7494ef617b4f7fa118a461",
         "zip": "1480c0e41321ac44d8d495b44955d2483818b70b1719bca9f554f5ddc8947772",
         "cover": "7c32ab3ab379f26e46abb4a5adfd1d5994a174ee3e907bec063717727ba2e0e8"
-      }
+      },
+      "content_version": "1.0.0"
     }
   ]
 }

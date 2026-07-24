@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "version": "1.0.0",
-  "status": "VALIDATED_PUBLIC_RELEASE",
-  "publication_date": "2026-07-21",
+  "version": "1.1.0",
+  "status": "PUBLIC_RELEASE_PREPARED",
+  "publication_date": "2026-07-24",
   "manifest_self_hash_included": false,
   "files": [
     {
       "path": ".gitattributes",
-      "size_bytes": 119,
-      "sha256": "c5c9fd4ee67d1ea9ec9dd1a67f04599d53da08db5719baa7553b7196ec9b3824",
+      "size_bytes": 128,
+      "sha256": "04b88820df1d7aa758fe20e20214baf640be6cc5cc3090aad713243d5ff340f5",
       "media_type": "application/octet-stream"
     },
     {
       "path": ".gitignore",
-      "size_bytes": 92,
-      "sha256": "a12b84a24349daa6a32a9294bb8e8cde2e827ea42beebd69b83eb89f07e7be36",
+      "size_bytes": 102,
+      "sha256": "85de30b51a67f137093eed4c11acf5669bb20e0d5eef2ec54d54086f29440200",
       "media_type": "application/octet-stream"
     },
     {
@@ -25,14 +25,14 @@
     },
     {
       "path": "BOOK_METADATA.json",
-      "size_bytes": 1273,
-      "sha256": "3320c16a2499d23e10468b79208b5bcbfe681bca242350e1eed21720173d8754",
+      "size_bytes": 1335,
+      "sha256": "af3c57077684236f7c330a9bac24de615df3807d45a36697364f18525e3bad12",
       "media_type": "application/json"
     },
     {
       "path": "CITATION.cff",
-      "size_bytes": 1282,
-      "sha256": "633ffd7a1e1ad556ac4b6b832f87f22d5774c739a19cf7baeab1d303363e5f28",
+      "size_bytes": 1281,
+      "sha256": "8d105685b70d7997d1b76a9eb012928950435fa5dda3cb2857cd75e9eda214a3",
       "media_type": "application/yaml"
     },
     {
@@ -66,6 +66,12 @@
       "media_type": "image/png"
     },
     {
+      "path": "covers/it/WORLD_INTELLIGENCE_COVER_IT_v1_1_0.png",
+      "size_bytes": 2567008,
+      "sha256": "375a21824d4f8e742a65ff95c404e7c4c17c85cac8a35be8274550e06c09809e",
+      "media_type": "image/png"
+    },
+    {
       "path": "covers/nl/WORLD_INTELLIGENCE_COVER_NL_v1_0_0.png",
       "size_bytes": 2986748,
       "sha256": "5490534ad8c8116c517b5edf57aa787f1b1bff188c7916c8abf6e4d201c392a3",
@@ -85,8 +91,8 @@
     },
     {
       "path": "DOWNLOADS.md",
-      "size_bytes": 6235,
-      "sha256": "b213df28022a696028df46a71177d4f4942bbfa6824b0bdd3dc5be2a52a72bc0",
+      "size_bytes": 7011,
+      "sha256": "451cf9dd271519652464157dc92d5ba6596ae765bbd39f2dad8292aa199e989d",
       "media_type": "text/markdown"
     },
     {
@@ -114,6 +120,12 @@
       "media_type": "text/markdown"
     },
     {
+      "path": "editions/it/md/WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.md",
+      "size_bytes": 390777,
+      "sha256": "0e7c943286b6764437103089c1be08a73145d45693fc20a8b7551a8696c7b6c5",
+      "media_type": "text/markdown"
+    },
+    {
       "path": "editions/nl/md/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.md",
       "size_bytes": 390635,
       "sha256": "1be803b961d37617e366a68ed26902d418e84434bcdc678ff6e830a5621857c4",
@@ -133,9 +145,33 @@
     },
     {
       "path": "EDITIONS_MATRIX.json",
-      "size_bytes": 10977,
-      "sha256": "82d49b80974509ae6a38107cb3a91c31401f78e251d0cad1185248d1551a8c5a",
+      "size_bytes": 12827,
+      "sha256": "eac2efad35a56f89226933b3def789f8083e21f4001ee17cb59c6b901de0a864",
       "media_type": "application/json"
+    },
+    {
+      "path": "hashes/SHA256SUMS.metadata-only.txt",
+      "size_bytes": 875,
+      "sha256": "6e26984ddd8c3050877c539106f71d14092a5348f1b16b1383b936de4cbd0d07",
+      "media_type": "text/plain"
+    },
+    {
+      "path": "hashes/SHA256SUMS.release-assets.txt",
+      "size_bytes": 3708,
+      "sha256": "5642a86e80f68924b68bbe5459b04ac540edad65706e4a03670b29a51ae59954",
+      "media_type": "text/plain"
+    },
+    {
+      "path": "hashes/SHA256SUMS.repo-all.txt",
+      "size_bytes": 4212,
+      "sha256": "6126eb97aa5eb8e794b8e120f52aa90bb0220a5b4af46659588600c5fd1d267a",
+      "media_type": "text/plain"
+    },
+    {
+      "path": "hashes/SHA256SUMS.repo-layout.txt",
+      "size_bytes": 3827,
+      "sha256": "f11b39222edb29201fedc197c70bbe46c732ecc41348effc0597b28ace4ebd10",
+      "media_type": "text/plain"
     },
     {
       "path": "LICENSE",
@@ -145,20 +181,20 @@
     },
     {
       "path": "llms-full.txt",
-      "size_bytes": 5276,
-      "sha256": "423bcff50624081ded09c90628cc83e666f429250388b85f6252d45cb8188cbd",
+      "size_bytes": 738,
+      "sha256": "55084906b010a0c56fbace6255400075a3f348da2262b4f2bbfef881c059f3dd",
       "media_type": "text/plain"
     },
     {
       "path": "llms.txt",
-      "size_bytes": 692,
-      "sha256": "71014c735d8bdf5d7bd256d88ef194bbaa5a69c5fbe77d9dc207b321753acb31",
+      "size_bytes": 647,
+      "sha256": "6f249207aa946ff4cdaf73188974a6d2c67969d5028ca33239d0e73f706dad2f",
       "media_type": "text/plain"
     },
     {
       "path": "MACHINE_ENTRY.md",
-      "size_bytes": 914,
-      "sha256": "9187962ff70633aea4ab1b71d937bd5605ab411683b6218cacf377a776bc2295",
+      "size_bytes": 497,
+      "sha256": "4fc4418922a01b6884ab2291068ce2551fad042dbd3065a8406c8bf36bcf3c45",
       "media_type": "text/markdown"
     },
     {
@@ -169,32 +205,32 @@
     },
     {
       "path": "metadata/ASSET_MAP.json",
-      "size_bytes": 12701,
-      "sha256": "07f02c40fcd20139e7678f656be958be8aa9c71b56b74fc0936710a418a3e8c6",
+      "size_bytes": 14794,
+      "sha256": "09465e5f3e36fc4be9b0957d0a62ff1fcef70f338945e3cbc6d273afcfead715",
       "media_type": "application/json"
     },
     {
       "path": "metadata/COVER_PROVENANCE.json",
-      "size_bytes": 2029,
-      "sha256": "57ac09b7d938df259b50db1b3934165fa25047697d1a5fbb641eadf6cfc65573",
+      "size_bytes": 2375,
+      "sha256": "4c41f52b8ce227bdf915fa702e11a514c008e252d95b6223a1d043c9718f04c8",
       "media_type": "application/json"
     },
     {
       "path": "metadata/DOI.json",
-      "size_bytes": 909,
-      "sha256": "d3bb0fc17db9eaabb3eac6ef3b90bd73f8e7cdc4aecc306eca1b0fde6db2b217",
+      "size_bytes": 963,
+      "sha256": "f5e197dcba3c88aca26d6806818ca4dbbab290eb6c23831dbbcb39754142ba2b",
       "media_type": "application/json"
     },
     {
       "path": "metadata/RELEASE_STATUS.json",
-      "size_bytes": 776,
-      "sha256": "a4e050fe0852ef742e353d972bdf5ef157dd8239e05616af5e2411f0dc44c771",
+      "size_bytes": 703,
+      "sha256": "5a0ad2d970d83304ba8621bda380f47a049c9142fe9c747cd43abc85d52989db",
       "media_type": "application/json"
     },
     {
       "path": "metadata/SOURCE_PROVENANCE.json",
-      "size_bytes": 1962,
-      "sha256": "96f190c6b97ca88dbf69150bdde938577bd54cbc6985154d239937ff40e10733",
+      "size_bytes": 2479,
+      "sha256": "0da6160912766bf95650e6d1716acb8a9ff5c1a12317c82313232140147b165a",
       "media_type": "application/json"
     },
     {
@@ -205,20 +241,20 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 2284,
-      "sha256": "5557cfeeeae3c8ca7a52fa69364ace0ff247de064acd11d34a49d418efdedc77",
+      "size_bytes": 2244,
+      "sha256": "026d90f0cdf1430c114a9ec5087a7d4551a4f42d2d636780d584aa40b8434430",
       "media_type": "text/markdown"
     },
     {
       "path": "RELEASE_STATUS.md",
-      "size_bytes": 681,
-      "sha256": "644fa37fbc63f9a75e54b6c7a0fcf33d4782ca3f2ef70e9a18e9bfd96b6a4831",
+      "size_bytes": 611,
+      "sha256": "24a88da4b63f887a998827742169dfa73fe86bd92e03a307438a961baa4e81cf",
       "media_type": "text/markdown"
     },
     {
       "path": "REPO_INDEX.json",
-      "size_bytes": 14536,
-      "sha256": "2e47c1e0d706b829033900810a32e16475058e1a0fd1537caf46813b7b96c06f",
+      "size_bytes": 16638,
+      "sha256": "e90bd15c2ea92c512950a5a15fa8aa607b0c7a2462d418d4de312f11ea574cf4",
       "media_type": "application/json"
     },
     {

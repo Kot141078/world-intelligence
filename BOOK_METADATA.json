@@ -3,7 +3,7 @@
   "subtitle": "Humans, c, and Temporal AI Presence Beyond the Age of Agents",
   "author": "Ivan Kotov",
   "year": 2026,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "languages": [
     "en-GB",
     "ru",
@@ -11,6 +11,7 @@
     "de",
     "es",
     "nl-NL",
+    "it-IT",
     "zh-CN"
   ],
   "complete_structure": {
@@ -20,11 +21,12 @@
   },
   "website": "https://ivankotov.eu/world-intelligence/",
   "repository": "https://github.com/Kot141078/world-intelligence",
-  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0",
+  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0",
   "identifiers": {
-    "doi": "10.5281/zenodo.21497098",
+    "doi": "PENDING_ZENODO_NEW_VERSION",
     "concept_doi": "10.5281/zenodo.21497097",
-    "zenodo_record": "https://zenodo.org/records/21497098"
+    "previous_version_doi": "10.5281/zenodo.21497098",
+    "zenodo_record": "PENDING_ZENODO_NEW_VERSION"
   },
   "rights": {
     "copyright": "Copyright © 2026 Ivan Kotov",

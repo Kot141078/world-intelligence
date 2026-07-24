@@ -2,50 +2,57 @@
   "schema_version": "1.0",
   "covers": [
     {
-      "filename": "WORLD_INTELLIGENCE_COVER_ART_EN.png",
+      "filename": "WORLD_INTELLIGENCE_COVER_EN_v1_0_0.png",
       "sha256": "1edb631f361392f6c3db6bc2689b3139aa7df31db4b3eab3c9e6f809d53b830c",
       "language": "EN",
       "role": "canonical portrait cover source",
       "classification": "exact source copy"
     },
     {
-      "filename": "WORLD_INTELLIGENCE_COVER_ART_RU.png",
+      "filename": "WORLD_INTELLIGENCE_COVER_RU_v1_0_0.png",
       "sha256": "7c065c796dbe73a113b2497f1aef836034e16c83177d1e4e818e363cba0dae62",
       "language": "RU",
       "role": "canonical portrait cover source",
       "classification": "exact source copy"
     },
     {
-      "filename": "WORLD_INTELLIGENCE_COVER_ART_FR.png",
+      "filename": "WORLD_INTELLIGENCE_COVER_FR_v1_0_0.png",
       "sha256": "f149158b3f3fea9dc28f34643fdb3deebf7210009bda84ad904fa5f7000750cf",
       "language": "FR",
       "role": "canonical portrait cover source",
       "classification": "exact source copy"
     },
     {
-      "filename": "WORLD_INTELLIGENCE_COVER_ART_DE.png",
+      "filename": "WORLD_INTELLIGENCE_COVER_DE_v1_0_0.png",
       "sha256": "b80027847bddcaccbc05ff91a377192147a329045533240fc78b69e3a4620548",
       "language": "DE",
       "role": "canonical portrait cover source",
       "classification": "exact source copy"
     },
     {
-      "filename": "WORLD_INTELLIGENCE_COVER_ART_ES.png",
-      "sha256": "98d33549b2924ddf351452a7e7c0d5f9e0960e6643eccf1db8894345447f0f2e",
+      "filename": "WORLD_INTELLIGENCE_COVER_ES_v1_0_0.png",
+      "sha256": "b61ad192fec20c554193f00fe096a6cc42efd6f708b60262d80255d2325b9ead",
       "language": "ES",
       "role": "canonical portrait cover source",
       "classification": "generative text-localization reconstruction"
     },
     {
-      "filename": "WORLD_INTELLIGENCE_COVER_ART_NL.png",
-      "sha256": "f339e86508f43be9bc661b538b3fb45954ae33c43154a8f7271c9b6a35043f22",
+      "filename": "WORLD_INTELLIGENCE_COVER_NL_v1_0_0.png",
+      "sha256": "5490534ad8c8116c517b5edf57aa787f1b1bff188c7916c8abf6e4d201c392a3",
       "language": "NL",
       "role": "canonical portrait cover source",
       "classification": "generative text-localization reconstruction"
     },
     {
-      "filename": "WORLD_INTELLIGENCE_COVER_ART_ZH-CN.png",
-      "sha256": "4ab6c5ede5dac823cab5fad1cad895f152bb5f765d1c1a1958dd5559c15a6948",
+      "filename": "WORLD_INTELLIGENCE_COVER_IT_v1_1_0.png",
+      "sha256": "375a21824d4f8e742a65ff95c404e7c4c17c85cac8a35be8274550e06c09809e",
+      "language": "IT",
+      "role": "canonical portrait cover source",
+      "classification": "authorized typography-only derivation from titleless portrait source"
+    },
+    {
+      "filename": "WORLD_INTELLIGENCE_COVER_ZH-CN_v1_0_0.png",
+      "sha256": "7c32ab3ab379f26e46abb4a5adfd1d5994a174ee3e907bec063717727ba2e0e8",
       "language": "ZH-CN",
       "role": "canonical portrait cover source",
       "classification": "generative text-localization reconstruction"
