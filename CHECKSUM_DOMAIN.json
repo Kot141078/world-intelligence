@@ -1,0 +1,49 @@
+{
+  "schema_version": "checksum-domain.v1",
+  "document_id": "world-intelligence-v1.1.0-checksum-domain",
+  "last_verified": "2026-08-07",
+  "repository": "https://github.com/Kot141078/world-intelligence",
+  "observed_head_commit": "069c995703ef1648f06e1363fb37491835ed363e",
+  "scope": "Interpretation layer for repository-layout manifests; release-asset and metadata-only manifests remain raw-byte domains.",
+  "authority_rule": "The two repository-layout manifests recorded CRLF representations of .gitattributes and .gitignore. Current Git blobs and checkout policy use LF. This declaration makes that byte-domain conversion explicit without altering publication or release bytes.",
+  "claim_boundary": "A checksum match establishes byte identity in the declared hash domain only; it does not establish authorship beyond cited metadata, completeness, translation quality, scientific validity, safety, or deployment status.",
+  "manifests": [
+    {
+      "path": "hashes/SHA256SUMS.repo-all.txt",
+      "hash_algorithm": "sha256",
+      "default_mode": "raw_bytes",
+      "path_modes": {
+        "crlf_text_bytes": [
+          ".gitattributes",
+          ".gitignore"
+        ]
+      },
+      "expected_entries": 43
+    },
+    {
+      "path": "hashes/SHA256SUMS.repo-layout.txt",
+      "hash_algorithm": "sha256",
+      "default_mode": "raw_bytes",
+      "path_modes": {
+        "crlf_text_bytes": [
+          ".gitattributes",
+          ".gitignore"
+        ]
+      },
+      "expected_entries": 39
+    },
+    {
+      "path": "hashes/SHA256SUMS.metadata-only.txt",
+      "hash_algorithm": "sha256",
+      "default_mode": "raw_bytes",
+      "path_modes": {
+        "crlf_text_bytes": []
+      },
+      "expected_entries": 10
+    }
+  ],
+  "verification": {
+    "command": "python3 tools/verify_checksum_domain.py",
+    "normalization_rule": "For crlf_text_bytes only, an LF checkout is transformed to CRLF before hashing. Existing CRLF bytes are hashed unchanged; mixed or bare-CR input is rejected."
+  }
+}
