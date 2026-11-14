@@ -8,6 +8,8 @@
 
 [Ler a edição integral em Markdown](md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md)
 
+[Markdown integral em texto bruto](https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.3.0/editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md) — acesso ao texto completo se a prévia do GitHub limitar a exibição.
+
 ## Downloads
 
 - [PDF](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf)

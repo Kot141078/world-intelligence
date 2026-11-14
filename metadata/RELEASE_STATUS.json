@@ -1,8 +1,8 @@
 {
   "version": "1.3.0",
-  "status": "PUBLIC_RELEASE_PREPARED",
+  "status": "PUBLISHED_AND_VERIFIED",
   "publication_date": "2026-11-14",
-  "validation": "VALIDATED_LOCAL_PREPUBLICATION",
+  "validation": "VERIFIED_PUBLIC_BYTES_AND_LINKS",
   "tag": "v1.3.0",
   "repository": "https://github.com/Kot141078/world-intelligence",
   "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.3.0",
@@ -16,5 +16,13 @@
   },
   "content_versions": {
     "pt-BR": "1.0.0"
+  },
+  "published_at": "2026-11-14T14:10:47Z",
+  "release_commit": "a20986426c96f38d4ba4c1bff495182088b3e6dd",
+  "verification": {
+    "public_downloads": "Seven separate release assets downloaded without Authorization; exact SHA-256 and sizes verified.",
+    "integrity_ci": "https://github.com/Kot141078/world-intelligence/actions/runs/43603187023",
+    "preview": "GitHub reports richTextTruncated; complete raw Markdown and individual MD download are available.",
+    "full_markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.3.0/editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md"
   }
 }

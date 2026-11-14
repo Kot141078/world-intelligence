@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "1.3.0",
-  "status": "PUBLIC_RELEASE_PREPARED",
+  "status": "PUBLISHED_AND_VERIFIED",
   "publication_date": "2026-11-14",
   "manifest_self_hash_included": false,
   "files": [
@@ -91,20 +91,20 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 3298,
-      "sha256": "975ad5681a67869ec0b60ba308a89ec8b4d746f37b34052e65d1b3a404f3ca6e",
+      "size_bytes": 3470,
+      "sha256": "5c19bf126f3986f0f007bbbe4c07ae4a4eeca35a1676079b4a629598c9bb4ba3",
       "media_type": "application/octet-stream"
     },
     {
       "path": "RELEASE_STATUS.md",
-      "size_bytes": 935,
-      "sha256": "0f9a0c9690fbfe673052d134575dc07ecf7d86f313b93d85fc16ccbbff3a067a",
+      "size_bytes": 1472,
+      "sha256": "42661b5083935fc520037f16d794e647457f82f3110bf3a0939cad1d9ac80820",
       "media_type": "application/octet-stream"
     },
     {
       "path": "REPO_INDEX.json",
-      "size_bytes": 20202,
-      "sha256": "e831508ab31d1e4039755d9264d2a4c17d260ad81a79cc20851ab80dfa93105a",
+      "size_bytes": 20201,
+      "sha256": "d7d62a4bf785adf5aa42569915be2318ff57d4d898c1ecae66a444e7edf51909",
       "media_type": "application/json"
     },
     {
@@ -205,8 +205,8 @@
     },
     {
       "path": "editions/pt-BR/README.md",
-      "size_bytes": 1574,
-      "sha256": "8c50df4556f037c276402437fd4d9a2c7805710232f06e227c2f77dc31cda29c",
+      "size_bytes": 1829,
+      "sha256": "a49074923c95b4e925780f06820c2aba498d44e6f0fa75209dc21408c86bee7d",
       "media_type": "application/octet-stream"
     },
     {
@@ -230,7 +230,7 @@
     {
       "path": "hashes/SHA256SUMS.metadata-only.txt",
       "size_bytes": 875,
-      "sha256": "bf92f83a45d67af4d7c6cdc58b905fbd393e904e33e184e8c08e17887cfa0a53",
+      "sha256": "ef2bc006f01e9d86d2bb0d4c76aa80b35389bed56f19bd1d0b14c4a640bb8142",
       "media_type": "text/plain"
     },
     {
@@ -254,7 +254,7 @@
     {
       "path": "hashes/SHA256SUMS.repo-layout.txt",
       "size_bytes": 4462,
-      "sha256": "e90e5fd04801a9d26d38737e37247a54df5740866cfbf8b99bc5e260a8df5eee",
+      "sha256": "36b32aaa8b9accac2d57828839e8b01845997eb4cbf2380ea7416e535d62175f",
       "media_type": "text/plain"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "path": "metadata/RELEASE_STATUS.json",
-      "size_bytes": 727,
-      "sha256": "7829b2fd233e2c56c2c9a9f213d441e5529eb4bc842d89d532dbce86bc8f0f37",
+      "size_bytes": 1366,
+      "sha256": "9a2eb1480fcda5fa98ca172475eb6e75fd7dc548ad19d1fd6b6231292e4f1999",
       "media_type": "application/json"
     },
     {
