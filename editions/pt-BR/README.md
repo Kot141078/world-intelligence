@@ -10,14 +10,14 @@
 
 ## Downloads
 
-- [PDF](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf)
-- [EPUB](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub)
-- [DOCX](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx)
-- [Markdown](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md)
-- [LICENSE — condições de uso](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/LICENSE)
-- [SHA-256 dos arquivos](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_2_0_SHA256SUMS.txt)
+- [PDF](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf)
+- [EPUB](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub)
+- [DOCX](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx)
+- [Markdown](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md)
+- [LICENSE — condições de uso](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/LICENSE)
+- [SHA-256 dos arquivos](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_3_0_SHA256SUMS.txt)
 
-[Baixar o conjunto completo com LICENSE (ZIP)](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WI_PTBR_PUBLICATION_v1.0.0_WITH_LICENSE.zip)
+[Baixar o conjunto completo com LICENSE (ZIP)](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WI_PTBR_PUBLICATION_v1.0.0_WITH_LICENSE.zip)
 
 Prólogo + capítulos 1–22 + epílogo. Versão do conteúdo: 1.0.0.
 

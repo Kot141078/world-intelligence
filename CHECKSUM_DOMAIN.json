@@ -1,6 +1,6 @@
 {
   "schema_version": "checksum-domain.v1",
-  "document_id": "world-intelligence-v1.2.0-checksum-domain",
+  "document_id": "world-intelligence-v1.3.0-checksum-domain",
   "last_verified": "2026-11-14",
   "repository": "https://github.com/Kot141078/world-intelligence",
   "observed_head_commit": "210124f75a9fd8d813d9c809b4737b70693402e8",
@@ -18,7 +18,7 @@
           ".gitignore"
         ]
       },
-      "expected_entries": 50
+      "expected_entries": 51
     },
     {
       "path": "hashes/SHA256SUMS.repo-layout.txt",
@@ -51,7 +51,7 @@
     "manifest_json": "All tracked public files except MANIFEST.json and hashes/SHA256SUMS.repo-all.txt, preventing mutual hashing.",
     "release_assets": {
       "v1.1.0": "hashes/SHA256SUMS.release-assets.txt",
-      "v1.2.0": "hashes/SHA256SUMS.release-assets.v1.2.0.txt"
+      "v1.3.0": "hashes/SHA256SUMS.release-assets.v1.3.0.txt"
     },
     "manifest_json_path_modes": {
       "crlf_text_bytes": [

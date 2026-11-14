@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "status": "PUBLIC_RELEASE_PREPARED",
   "publication_date": "2026-11-14",
   "validation": "VALIDATED_LOCAL_PREPUBLICATION",
-  "tag": "v1.2.0",
+  "tag": "v1.3.0",
   "repository": "https://github.com/Kot141078/world-intelligence",
-  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0",
+  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.3.0",
   "website": "https://ivankotov.eu/world-intelligence/",
   "previous_release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0",
   "zenodo": {

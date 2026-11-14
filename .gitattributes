@@ -7,3 +7,6 @@
 LICENSE text eol=lf
 
 *.png binary
+
+*.yml text eol=lf
+*.py text eol=lf

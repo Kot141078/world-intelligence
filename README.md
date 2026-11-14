@@ -12,7 +12,7 @@ The fixed-layout, editable, ebook, and complete-package files are published as a
 
 [Inteligência mundial](editions/pt-BR/README.md) — Pessoas, c e a presença temporal de IA após a era dos agentes.
 
-[Read online](editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md) · [PDF](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf) · [EPUB](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub) · [DOCX](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx) · [Download MD](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md) · [LICENSE](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/LICENSE)
+[Read online](editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md) · [PDF](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf) · [EPUB](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub) · [DOCX](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx) · [Download MD](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md) · [LICENSE](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/LICENSE)
 
 ## Complete structure
 
@@ -42,14 +42,14 @@ See the stable [download matrix](DOWNLOADS.md) for tag-pinned reading and packag
 
 ## DOI and archival status
 
-The GitHub v1.2.0 edition adds Brazilian Portuguese. Zenodo archival publication for this release is pending; no new version DOI has been reserved. The previous frozen Zenodo record does not include this Portuguese edition.
+The GitHub v1.3.0 edition adds Brazilian Portuguese. Zenodo archival publication for this release is pending; no new version DOI has been reserved. The previous frozen Zenodo record does not include this Portuguese edition.
 
 - **All-versions DOI:** [10.5281/zenodo.21497097](https://doi.org/10.5281/zenodo.21497097)
 - **Previous v1.0.0 DOI:** [10.5281/zenodo.21497098](https://doi.org/10.5281/zenodo.21497098)
 
-Suggested citation for the GitHub v1.2.0 edition:
+Suggested citation for the GitHub v1.3.0 edition:
 
-> Kotov, Ivan. *World Intelligence: Humans, c, and Temporal AI Presence Beyond the Age of Agents - Complete Multilingual Edition v1.2.0.* Ivan Kotov, 2026. https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0
+> Kotov, Ivan. *World Intelligence: Humans, c, and Temporal AI Presence Beyond the Age of Agents - Complete Multilingual Edition v1.3.0.* Ivan Kotov, 2026. https://github.com/Kot141078/world-intelligence/releases/tag/v1.3.0
 
 ## Rights
 
@@ -69,5 +69,5 @@ No audiobook, narration, public-recitation, text-to-speech, synthetic-voice, voi
 
 The historical serial publication remains available at https://github.com/Kot141078/world-intelligence-serial-edition-01.
 
-Canonical release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0
+Canonical release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.3.0
 Publication website: https://ivankotov.eu/world-intelligence/

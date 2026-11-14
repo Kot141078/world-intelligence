@@ -1,15 +1,15 @@
 # Downloads
 
-Stable downloads for **World Intelligence - Complete Multilingual Edition v1.2.0**.
+Stable downloads for **World Intelligence - Complete Multilingual Edition v1.3.0**.
 
-Tagged release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0
+Tagged release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.3.0
 
 ## Archival record and citation
 
 - [All Zenodo versions](https://doi.org/10.5281/zenodo.21497097)
 - Previous frozen record: [v1.0.0](https://doi.org/10.5281/zenodo.21497098)
 
-Zenodo archival publication for GitHub v1.2.0 is pending. No Zenodo write or new version DOI reservation is part of this release. The previous frozen record does not include pt-BR.
+Zenodo archival publication for GitHub v1.3.0 is pending. No Zenodo write or new version DOI reservation is part of this release. The previous frozen record does not include pt-BR.
 
 ## Português brasileiro (pt-BR)
 
@@ -17,9 +17,9 @@ Zenodo archival publication for GitHub v1.2.0 is pending. No Zenodo write or new
 
 | PDF | EPUB | DOCX | MD | FB2 |
 | --- | --- | --- | --- | --- |
-| [PDF](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf) | [EPUB](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub) | [DOCX](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx) | [MD](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md) | — |
+| [PDF](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf) | [EPUB](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub) | [DOCX](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx) | [MD](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md) | — |
 
-[LICENSE](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/LICENSE) · [SHA-256](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_2_0_SHA256SUMS.txt) · [Conjunto completo com LICENSE (ZIP)](https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WI_PTBR_PUBLICATION_v1.0.0_WITH_LICENSE.zip)
+[LICENSE](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/LICENSE) · [SHA-256](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_3_0_SHA256SUMS.txt) · [Conjunto completo com LICENSE (ZIP)](https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/WI_PTBR_PUBLICATION_v1.0.0_WITH_LICENSE.zip)
 
 Content version: 1.0.0. EPUB is available for pt-BR; EPUB is not available for the eight earlier languages. Their existing FB2 downloads are retained below.
 
