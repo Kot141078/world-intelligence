@@ -1,9 +1,9 @@
 {
   "schema_version": "checksum-domain.v1",
-  "document_id": "world-intelligence-v1.1.0-checksum-domain",
-  "last_verified": "2026-08-07",
+  "document_id": "world-intelligence-v1.2.0-checksum-domain",
+  "last_verified": "2026-11-14",
   "repository": "https://github.com/Kot141078/world-intelligence",
-  "observed_head_commit": "069c995703ef1648f06e1363fb37491835ed363e",
+  "observed_head_commit": "210124f75a9fd8d813d9c809b4737b70693402e8",
   "scope": "Interpretation layer for repository-layout manifests; release-asset and metadata-only manifests remain raw-byte domains.",
   "authority_rule": "The two repository-layout manifests recorded CRLF representations of .gitattributes and .gitignore. Current Git blobs and checkout policy use LF. This declaration makes that byte-domain conversion explicit without altering publication or release bytes.",
   "claim_boundary": "A checksum match establishes byte identity in the declared hash domain only; it does not establish authorship beyond cited metadata, completeness, translation quality, scientific validity, safety, or deployment status.",
@@ -18,7 +18,7 @@
           ".gitignore"
         ]
       },
-      "expected_entries": 43
+      "expected_entries": 50
     },
     {
       "path": "hashes/SHA256SUMS.repo-layout.txt",
@@ -30,7 +30,7 @@
           ".gitignore"
         ]
       },
-      "expected_entries": 39
+      "expected_entries": 45
     },
     {
       "path": "hashes/SHA256SUMS.metadata-only.txt",
@@ -45,5 +45,19 @@
   "verification": {
     "command": "python3 tools/verify_checksum_domain.py",
     "normalization_rule": "For crlf_text_bytes only, an LF checkout is transformed to CRLF before hashing. Existing CRLF bytes are hashed unchanged; mixed or bare-CR input is rejected."
+  },
+  "coverage": {
+    "repo_all": "All tracked public files except hashes/SHA256SUMS.repo-all.txt itself.",
+    "manifest_json": "All tracked public files except MANIFEST.json and hashes/SHA256SUMS.repo-all.txt, preventing mutual hashing.",
+    "release_assets": {
+      "v1.1.0": "hashes/SHA256SUMS.release-assets.txt",
+      "v1.2.0": "hashes/SHA256SUMS.release-assets.v1.2.0.txt"
+    },
+    "manifest_json_path_modes": {
+      "crlf_text_bytes": [
+        ".gitattributes",
+        ".gitignore"
+      ]
+    }
   }
 }

@@ -1,15 +1,22 @@
 # World Intelligence
 
-World Intelligence by Ivan Kotov - complete multilingual edition v1.1.0.
+World Intelligence by Ivan Kotov - complete multilingual edition v1.2.0.
 
 Repository: https://github.com/Kot141078/world-intelligence
-Release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0
+Release: https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0
 Website: https://ivankotov.eu/world-intelligence/
 All-versions DOI: https://doi.org/10.5281/zenodo.21497097
 Previous v1.0.0 DOI: https://doi.org/10.5281/zenodo.21497098
 
-Languages: English, Russian, French, German, Spanish, Dutch, Italian, Simplified Chinese.
-Formats: Markdown, PDF, DOCX, FB2, complete ZIP packages.
+Languages: English, Russian, French, German, Spanish, Dutch, Italian, Simplified Chinese, Português brasileiro (pt-BR).
+Formats: Markdown, PDF, DOCX, FB2, EPUB, complete ZIP packages.
 Rights: all rights reserved; limited non-commercial sharing of complete, unmodified files only.
 
-Download matrix: https://github.com/Kot141078/world-intelligence/blob/v1.1.0/DOWNLOADS.md
+Download matrix: https://github.com/Kot141078/world-intelligence/blob/v1.2.0/DOWNLOADS.md
+
+Português brasileiro (pt-BR): Inteligência mundial
+Edition page: https://github.com/Kot141078/world-intelligence/tree/v1.2.0/editions/pt-BR
+Raw Markdown: https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.2.0/editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md
+Downloads: https://github.com/Kot141078/world-intelligence/blob/v1.2.0/DOWNLOADS.md
+EPUB availability: pt-BR only; FB2 availability: the eight earlier languages only.
+Zenodo v1.2.0 archival publication and new version DOI: pending; the previous frozen record does not include pt-BR.

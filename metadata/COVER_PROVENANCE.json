@@ -56,6 +56,18 @@
       "language": "ZH-CN",
       "role": "canonical portrait cover source",
       "classification": "generative text-localization reconstruction"
+    },
+    {
+      "filename": "WORLD_INTELLIGENCE_COVER_PT-BR_v1_0_0.png",
+      "path": "covers/pt-BR/WORLD_INTELLIGENCE_COVER_PT-BR_v1_0_0.png",
+      "sha256": "b8e4f733480b074adb0f8e0b2fffb1a2dc1c6834e95813d017e14e6463292b5d",
+      "language": "PT-BR",
+      "language_tag": "pt-BR",
+      "role": "canonical portrait cover source",
+      "classification": "exact source copy",
+      "size_bytes": 3168040,
+      "width_px": 1024,
+      "height_px": 1536
     }
   ]
 }

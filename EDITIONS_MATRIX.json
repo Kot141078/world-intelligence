@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "version": "1.1.0",
-  "release": "v1.1.0",
+  "version": "1.2.0",
+  "release": "v1.2.0",
   "editions": [
     {
       "language": "English",
@@ -177,6 +177,34 @@
         "fb2": "8a657610c365a038b24a675e2cfec6862f786bbe6b7494ef617b4f7fa118a461",
         "zip": "1480c0e41321ac44d8d495b44955d2483818b70b1719bca9f554f5ddc8947772",
         "cover": "7c32ab3ab379f26e46abb4a5adfd1d5994a174ee3e907bec063717727ba2e0e8"
+      }
+    },
+    {
+      "language": "Portuguese (Brazil)",
+      "language_code": "PT-BR",
+      "language_tag": "pt-BR",
+      "localized_title": "Inteligência mundial",
+      "localized_subtitle": "Pessoas, c e a presença temporal de IA após a era dos agentes",
+      "content_version": "1.0.0",
+      "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.2.0/editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md",
+      "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf",
+      "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx",
+      "epub_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub",
+      "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WI_PTBR_PUBLICATION_v1.0.0_WITH_LICENSE.zip",
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.2.0/covers/pt-BR/WORLD_INTELLIGENCE_COVER_PT-BR_v1_0_0.png",
+      "edition_url": "https://github.com/Kot141078/world-intelligence/tree/v1.2.0/editions/pt-BR",
+      "markdown_download_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md",
+      "license_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/LICENSE",
+      "checksums_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_2_0_SHA256SUMS.txt",
+      "status": "PUBLICATION_FILES_BYTE_VERIFIED",
+      "sha256": {
+        "md": "20098c3b8f79b7a3c0554843b501c97a4ef67e6a4cbaf9c484371e8b5c15813e",
+        "pdf": "27d1116702106110156732c0cb5dfa992f10bd8997b362ff4a48702687cc6a2a",
+        "docx": "61724a25ab39f59e701184494a1a9d462cbb16b7ec6d261d701fd9df956e3a69",
+        "epub": "4e8721381d6a28c68bced349aa5b1ee44aa0879c9f9c974a55ab4ce0f8ad5244",
+        "zip": "88ef7e250a5b6af41d369fbb4ef89e10f9542dd20236b4f087736da90c0ba8f4",
+        "cover": "b8e4f733480b074adb0f8e0b2fffb1a2dc1c6834e95813d017e14e6463292b5d",
+        "license": "2bebb7e0500f9fc433e82c4cf9f2b8e2998b7c032c49d20130675e77260ab1d9"
       }
     }
   ]

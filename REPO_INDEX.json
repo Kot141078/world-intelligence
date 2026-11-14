@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "https://github.com/Kot141078/world-intelligence",
   "website": "https://ivankotov.eu/world-intelligence/",
-  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0",
-  "downloads": "https://github.com/Kot141078/world-intelligence/blob/v1.1.0/DOWNLOADS.md",
+  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0",
+  "downloads": "https://github.com/Kot141078/world-intelligence/blob/v1.2.0/DOWNLOADS.md",
   "public_nodes": [
     {
       "type": "concept_doi",
@@ -26,13 +26,15 @@
     "es",
     "nl-NL",
     "it-IT",
-    "zh-CN"
+    "zh-CN",
+    "pt-BR"
   ],
   "formats": [
     "Markdown",
     "PDF",
     "DOCX",
-    "FB2"
+    "FB2",
+    "EPUB"
   ],
   "rights": "All rights reserved",
   "canonical_markdown_paths": [
@@ -43,7 +45,8 @@
     "editions/es/md/WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.md",
     "editions/nl/md/WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.md",
     "editions/it/md/WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.md",
-    "editions/zh-CN/md/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.md"
+    "editions/zh-CN/md/WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.md",
+    "editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md"
   ],
   "cover_paths": [
     "covers/en/WORLD_INTELLIGENCE_COVER_EN_v1_0_0.png",
@@ -53,44 +56,17 @@
     "covers/es/WORLD_INTELLIGENCE_COVER_ES_v1_0_0.png",
     "covers/nl/WORLD_INTELLIGENCE_COVER_NL_v1_0_0.png",
     "covers/it/WORLD_INTELLIGENCE_COVER_IT_v1_1_0.png",
-    "covers/zh-CN/WORLD_INTELLIGENCE_COVER_ZH-CN_v1_0_0.png"
+    "covers/zh-CN/WORLD_INTELLIGENCE_COVER_ZH-CN_v1_0_0.png",
+    "covers/pt-BR/WORLD_INTELLIGENCE_COVER_PT-BR_v1_0_0.png"
   ],
   "release_asset_names": [
-    "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_MULTILINGUAL_v1_1_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.zip",
-    "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.docx",
-    "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.fb2",
-    "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.pdf",
-    "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.zip",
-    "WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_1_0_SHA256SUMS.txt",
-    "WORLD_INTELLIGENCE_RELEASE_MANIFEST_v1_1_0.json"
+    "WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md",
+    "WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf",
+    "WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub",
+    "WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx",
+    "LICENSE",
+    "WI_PTBR_PUBLICATION_v1.0.0_WITH_LICENSE.zip",
+    "WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_2_0_SHA256SUMS.txt"
   ],
   "editions": [
     {
@@ -268,9 +244,96 @@
         "zip": "1480c0e41321ac44d8d495b44955d2483818b70b1719bca9f554f5ddc8947772",
         "cover": "7c32ab3ab379f26e46abb4a5adfd1d5994a174ee3e907bec063717727ba2e0e8"
       }
+    },
+    {
+      "language": "Portuguese (Brazil)",
+      "language_code": "PT-BR",
+      "language_tag": "pt-BR",
+      "localized_title": "Inteligência mundial",
+      "localized_subtitle": "Pessoas, c e a presença temporal de IA após a era dos agentes",
+      "content_version": "1.0.0",
+      "markdown_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.2.0/editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md",
+      "pdf_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.pdf",
+      "docx_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.docx",
+      "epub_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.epub",
+      "zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WI_PTBR_PUBLICATION_v1.0.0_WITH_LICENSE.zip",
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/world-intelligence/v1.2.0/covers/pt-BR/WORLD_INTELLIGENCE_COVER_PT-BR_v1_0_0.png",
+      "edition_url": "https://github.com/Kot141078/world-intelligence/tree/v1.2.0/editions/pt-BR",
+      "markdown_download_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md",
+      "license_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/LICENSE",
+      "checksums_url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.2.0/WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_2_0_SHA256SUMS.txt",
+      "status": "PUBLICATION_FILES_BYTE_VERIFIED",
+      "sha256": {
+        "md": "20098c3b8f79b7a3c0554843b501c97a4ef67e6a4cbaf9c484371e8b5c15813e",
+        "pdf": "27d1116702106110156732c0cb5dfa992f10bd8997b362ff4a48702687cc6a2a",
+        "docx": "61724a25ab39f59e701184494a1a9d462cbb16b7ec6d261d701fd9df956e3a69",
+        "epub": "4e8721381d6a28c68bced349aa5b1ee44aa0879c9f9c974a55ab4ce0f8ad5244",
+        "zip": "88ef7e250a5b6af41d369fbb4ef89e10f9542dd20236b4f087736da90c0ba8f4",
+        "cover": "b8e4f733480b074adb0f8e0b2fffb1a2dc1c6834e95813d017e14e6463292b5d",
+        "license": "2bebb7e0500f9fc433e82c4cf9f2b8e2998b7c032c49d20130675e77260ab1d9"
+      }
     }
   ],
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publication_status": "PUBLIC_RELEASE_PREPARED",
-  "canonical_tag": "v1.1.0"
+  "canonical_tag": "v1.2.0",
+  "inherited_releases": [
+    {
+      "tag": "v1.1.0",
+      "url": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0",
+      "release_asset_names": [
+        "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_DE_v1_0_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_EN_v1_0_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_ES_v1_0_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_FR_v1_0_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_IT_v1_1_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_MULTILINGUAL_v1_1_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_NL_v1_0_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_RU_v1_0_0.zip",
+        "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.docx",
+        "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.fb2",
+        "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.pdf",
+        "WORLD_INTELLIGENCE_COMPLETE_ZH-CN_v1_0_0.zip",
+        "WORLD_INTELLIGENCE_RELEASE_ASSETS_v1_1_0_SHA256SUMS.txt",
+        "WORLD_INTELLIGENCE_RELEASE_MANIFEST_v1_1_0.json"
+      ],
+      "note": "Eight earlier languages; their edition URLs and assets remain pinned to v1.1.0."
+    }
+  ],
+  "format_availability": {
+    "EPUB": [
+      "pt-BR"
+    ],
+    "FB2": [
+      "en-GB",
+      "ru",
+      "fr-FR",
+      "de",
+      "es",
+      "nl-NL",
+      "it-IT",
+      "zh-CN"
+    ]
+  }
 }

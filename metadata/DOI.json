@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "work": "World Intelligence",
-  "edition": "Complete Multilingual Edition v1.1.0",
-  "publication_date": "2026-07-24",
-  "version": "1.1.0",
+  "edition": "Complete Multilingual Edition v1.2.0",
+  "publication_date": "2026-11-14",
+  "version": "1.2.0",
   "version_doi": {
     "status": "PENDING_ZENODO_NEW_VERSION",
-    "role": "No DOI was reserved or created in this run"
+    "role": "GitHub v1.2.0 archival publication is pending; no new version DOI has been reserved or created."
   },
   "concept_doi": {
     "doi": "10.5281/zenodo.21497097",
@@ -16,10 +16,10 @@
   "previous_version_doi": {
     "doi": "10.5281/zenodo.21497098",
     "url": "https://doi.org/10.5281/zenodo.21497098",
-    "role": "Previous frozen v1.0.0 edition"
+    "role": "Previous frozen v1.0.0 edition; does not include the pt-BR publication."
   },
   "repository": "https://github.com/Kot141078/world-intelligence",
-  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0",
+  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0",
   "website": "https://ivankotov.eu/world-intelligence/",
   "rights": "All rights reserved with limited complete unmodified non-commercial sharing"
 }

@@ -1,18 +1,20 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "status": "PUBLIC_RELEASE_PREPARED",
-  "publication_date": "2026-07-24",
+  "publication_date": "2026-11-14",
   "validation": "VALIDATED_LOCAL_PREPUBLICATION",
-  "tag": "v1.1.0",
+  "tag": "v1.2.0",
   "repository": "https://github.com/Kot141078/world-intelligence",
-  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0",
+  "release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.2.0",
   "website": "https://ivankotov.eu/world-intelligence/",
-  "previous_release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.0.0",
+  "previous_release": "https://github.com/Kot141078/world-intelligence/releases/tag/v1.1.0",
   "zenodo": {
-    "status": "package_prepared_no_write",
+    "status": "PENDING_NOT_PERFORMED",
     "version_doi": "PENDING_ZENODO_NEW_VERSION",
     "concept_doi": "10.5281/zenodo.21497097",
-    "previous_version_doi": "10.5281/zenodo.21497098",
-    "file_count": 35
+    "previous_version_doi": "10.5281/zenodo.21497098"
+  },
+  "content_versions": {
+    "pt-BR": "1.0.0"
   }
 }

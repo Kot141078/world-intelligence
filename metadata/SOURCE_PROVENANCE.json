@@ -64,6 +64,20 @@
       "role": "canonical literary source",
       "classification": "canonical source",
       "content_version": "1.0.0"
+    },
+    {
+      "filename": "WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md",
+      "path": "editions/pt-BR/md/WORLD_INTELLIGENCE_COMPLETE_pt-BR_PUBLICATION_v1.0.0.md",
+      "sha256": "20098c3b8f79b7a3c0554843b501c97a4ef67e6a4cbaf9c484371e8b5c15813e",
+      "language": "PT-BR",
+      "language_tag": "pt-BR",
+      "role": "canonical literary source",
+      "classification": "author-approved publication source",
+      "content_version": "1.0.0",
+      "translation_route": "direct RU to pt-BR",
+      "source_language": "RU",
+      "source_content_version": "1.0.0",
+      "source_sha256": "cf25f651cc1554ceb1b2b24a7f95a57ad5d2756c3ad7e7674d1dd91ccdcced28"
     }
   ]
 }
